@@ -26,3 +26,8 @@ FastAPI · Docker · Kubernetes · AWS · Azure · Apache Kafka · CI/CD · dist
 
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/aayush-eklavya-99343603697070992355) · [Email](mailto:aayusheklavya2810@gmail.com)
+
+### Engineering project guide
+- **Business Onboarding Dashboard** demonstrates a Java backend and Angular frontend with service and API tests.
+- **Product Search Service** demonstrates Elasticsearch-backed search, facets, and autocomplete with a React frontend.
+- **Payments Event Service** demonstrates Kafka-driven settlement, idempotent payment creation, and a ledger.
