@@ -24,6 +24,8 @@ FastAPI · Docker · Kubernetes · AWS · Azure · Apache Kafka · CI/CD · dist
 - [Product Search Service](https://github.com/eklavyachamp28/product-search-service)
 - [Payments Event Service](https://github.com/eklavyachamp28/payments-event-service)
 
+- [LeetCode Practice](https://github.com/eklavyachamp28/leetcode-practice) — Java implementations with JUnit tests for graph, cache, interval, and other algorithm problems.
+
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/aayush-eklavya-99343603697070992355) · [Email](mailto:aayusheklavya2810@gmail.com)
 
