@@ -11,7 +11,7 @@ Based in Gurugram, Haryana, India. 5+ years of experience building data-intensiv
 - MLflow, Weights & Biases, Optuna, model evaluation, monitoring, drift detection and deployment
 
 ### Selected AI/ML Projects
-- [GenAI RAG Knowledge Assistant](https://github.com/eklavyachamp28/genai-rag-knowledge-assistant) — LangChain, LangGraph, Hugging Face embeddings, Chroma, cited retrieval and ranked retrieval evaluation.
+- [GenAI RAG Knowledge Assistant](https://github.com/eklavyachamp28/genai-rag-knowledge-assistant) — FastAPI and Streamlit demo with cited lexical retrieval, ranked retrieval evaluation, and an optional LangGraph and Chroma pipeline.
 - [Credit Card Fraud Detection ML](https://github.com/eklavyachamp28/credit-card-fraud-detection-ml) — imbalanced classification, FastAPI inference, probabilistic evaluation and MLflow / Weights & Biases tracking.
 - [Healthcare Claims Intelligence](https://github.com/eklavyachamp28/healthcare-claims-intelligence) — TF-IDF and transformer-based NLP classification with uncertainty-aware review routing.
 - [Advanced ML & Statistical Modeling](https://github.com/eklavyachamp28/advanced-ml-statistical-modeling) — XGBoost, Optuna, SHAP, bootstrap confidence intervals, permutation testing and MLflow.
