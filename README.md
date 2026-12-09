@@ -20,16 +20,11 @@ Based in Gurugram, Haryana, India. 5+ years of experience building data-intensiv
 FastAPI · Docker · Kubernetes · AWS · Azure · Apache Kafka · CI/CD · distributed systems · Java and Spring Boot
 
 ### Additional Engineering Projects
-- [Business Onboarding Dashboard](https://github.com/eklavyachamp28/business-onboarding-dashboard)
-- [Product Search Service](https://github.com/eklavyachamp28/product-search-service)
-- [Payments Event Service](https://github.com/eklavyachamp28/payments-event-service)
+- [Business Onboarding Dashboard](https://github.com/eklavyachamp28/business-onboarding-dashboard) — Java backend and Angular frontend with service and API tests.
+- [Product Search Service](https://github.com/eklavyachamp28/product-search-service) — Elasticsearch-backed search, facets, and autocomplete with React.
+- [Payments Event Service](https://github.com/eklavyachamp28/payments-event-service) — Kafka-driven settlement, idempotent creation, and a payment ledger.
 
 - [LeetCode Practice](https://github.com/eklavyachamp28/leetcode-practice) — Java implementations with JUnit tests for graph, cache, interval, and other algorithm problems.
 
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/aayush-eklavya-99343603697070992355) · [Email](mailto:aayusheklavya2810@gmail.com)
-
-### Engineering project guide
-- **Business Onboarding Dashboard** demonstrates a Java backend and Angular frontend with service and API tests.
-- **Product Search Service** demonstrates Elasticsearch-backed search, facets, and autocomplete with a React frontend.
-- **Payments Event Service** demonstrates Kafka-driven settlement, idempotent payment creation, and a ledger.
