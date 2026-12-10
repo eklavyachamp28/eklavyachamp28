@@ -12,9 +12,9 @@ Based in Gurugram, Haryana, India. 5+ years of experience building data-intensiv
 
 ### Selected AI/ML Projects
 - [GenAI RAG Knowledge Assistant](https://github.com/eklavyachamp28/genai-rag-knowledge-assistant) — FastAPI and Streamlit demo with cited lexical retrieval, ranked retrieval evaluation, and an optional LangGraph and Chroma pipeline.
-- [Credit Card Fraud Detection ML](https://github.com/eklavyachamp28/credit-card-fraud-detection-ml) — imbalanced classification, FastAPI inference, probabilistic evaluation and MLflow / Weights & Biases tracking.
-- [Healthcare Claims Intelligence](https://github.com/eklavyachamp28/healthcare-claims-intelligence) — TF-IDF and transformer-based NLP classification with uncertainty-aware review routing.
-- [Advanced ML & Statistical Modeling](https://github.com/eklavyachamp28/advanced-ml-statistical-modeling) — XGBoost, Optuna, SHAP, bootstrap confidence intervals, permutation testing and MLflow.
+- [Credit Card Fraud Detection ML](https://github.com/eklavyachamp28/credit-card-fraud-detection-ml) — synthetic transaction data, imbalanced classification, FastAPI inference, probabilistic evaluation and MLflow / Weights & Biases tracking.
+- [Healthcare Claims Intelligence](https://github.com/eklavyachamp28/healthcare-claims-intelligence) — synthetic claims data, TF-IDF and transformer-based NLP classification with uncertainty-aware review routing.
+- [Advanced ML & Statistical Modeling](https://github.com/eklavyachamp28/advanced-ml-statistical-modeling) — synthetic benchmark with XGBoost, Optuna, SHAP, bootstrap confidence intervals, permutation testing and MLflow.
 
 ### Engineering & Delivery
 FastAPI · Docker · Kubernetes · AWS · Azure · Apache Kafka · CI/CD · distributed systems · Java and Spring Boot
