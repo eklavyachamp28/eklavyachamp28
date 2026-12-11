@@ -16,6 +16,8 @@ Based in Gurugram, Haryana, India. 5+ years of experience building data-intensiv
 - [Healthcare Claims Intelligence](https://github.com/eklavyachamp28/healthcare-claims-intelligence) — synthetic claims data, TF-IDF and transformer-based NLP classification with uncertainty-aware review routing.
 - [Advanced ML & Statistical Modeling](https://github.com/eklavyachamp28/advanced-ml-statistical-modeling) — synthetic benchmark with XGBoost, Optuna, SHAP, bootstrap confidence intervals, permutation testing and MLflow.
 
+Start with the [RAG API example](https://github.com/eklavyachamp28/genai-rag-knowledge-assistant#api-example) to try cited document retrieval or the [quick statistical experiment](https://github.com/eklavyachamp28/advanced-ml-statistical-modeling#quick-experiment-run) to reproduce the synthetic benchmark.
+
 ### Engineering & Delivery
 FastAPI · Docker · Kubernetes · AWS · Azure · Apache Kafka · CI/CD · distributed systems · Java and Spring Boot
 
